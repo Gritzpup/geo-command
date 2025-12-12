@@ -1,0 +1,27 @@
+{
+  "name": "geo-command",
+  "version": "0.1.0",
+  "description": "Persistent living-world RTS fed by real geopolitical events",
+  "private": true,
+  "workspaces": [
+    "shared",
+    "services/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "clean": "rm -rf node_modules && npm run clean --workspaces --if-present"
+  },
+  "keywords": [
+    "rts",
+    "strategy",
+    "geopolitics",
+    "simulation",
+    "godot",
+    "game"
+  ],
+  "author": "",
+  "license": "UNLICENSED"
+}

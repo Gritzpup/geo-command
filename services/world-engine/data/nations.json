@@ -1,0 +1,40 @@
+{
+  "nations": [
+    {
+      "id": "US",
+      "name": "United States",
+      "code": "US",
+      "capital": "Washington D.C.",
+      "color": "#3C3B6E"
+    },
+    {
+      "id": "RU",
+      "name": "Russia",
+      "code": "RU",
+      "capital": "Moscow",
+      "color": "#D52B1E"
+    },
+    {
+      "id": "CN",
+      "name": "China",
+      "code": "CN",
+      "capital": "Beijing",
+      "color": "#DE2910"
+    },
+    {
+      "id": "UA",
+      "name": "Ukraine",
+      "code": "UA",
+      "capital": "Kyiv",
+      "color": "#005BBB"
+    },
+    {
+      "id": "IR",
+      "name": "Iran",
+      "code": "IR",
+      "capital": "Tehran",
+      "color": "#239F40"
+    }
+  ],
+  "note": "This is reference data. Actual nation state is defined in NationManager.ts"
+}

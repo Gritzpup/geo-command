@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="globe" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a365d"/>
+      <stop offset="100%" style="stop-color:#2d5a87"/>
+    </linearGradient>
+  </defs>
+  <!-- Globe -->
+  <circle cx="64" cy="64" r="56" fill="url(#globe)" stroke="#4a90d9" stroke-width="2"/>
+  <!-- Grid lines -->
+  <ellipse cx="64" cy="64" rx="56" ry="20" fill="none" stroke="#4a90d9" stroke-width="1" opacity="0.5"/>
+  <ellipse cx="64" cy="64" rx="56" ry="40" fill="none" stroke="#4a90d9" stroke-width="1" opacity="0.5"/>
+  <line x1="64" y1="8" x2="64" y2="120" stroke="#4a90d9" stroke-width="1" opacity="0.5"/>
+  <line x1="8" y1="64" x2="120" y2="64" stroke="#4a90d9" stroke-width="1" opacity="0.5"/>
+  <!-- Conflict markers -->
+  <circle cx="45" cy="45" r="6" fill="#dc2626"/>
+  <circle cx="85" cy="55" r="6" fill="#dc2626"/>
+  <circle cx="50" cy="80" r="4" fill="#f59e0b"/>
+  <!-- Crosshair -->
+  <circle cx="64" cy="64" r="15" fill="none" stroke="#22c55e" stroke-width="2"/>
+  <line x1="64" y1="44" x2="64" y2="54" stroke="#22c55e" stroke-width="2"/>
+  <line x1="64" y1="74" x2="64" y2="84" stroke="#22c55e" stroke-width="2"/>
+  <line x1="44" y1="64" x2="54" y2="64" stroke="#22c55e" stroke-width="2"/>
+  <line x1="74" y1="64" x2="84" y2="64" stroke="#22c55e" stroke-width="2"/>
+</svg>

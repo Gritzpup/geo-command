@@ -1,0 +1,182 @@
+[gd_scene load_steps=2 format=3 uid="uid://world_map"]
+
+[ext_resource type="Script" path="res://scenes/world_map/WorldMap.gd" id="1_script"]
+
+[node name="WorldMap" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.02, 0.05, 0.1, 1)
+
+[node name="MapContainer" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Camera2D" type="Camera2D" parent="MapContainer"]
+position = Vector2(960, 540)
+zoom = Vector2(1, 1)
+
+[node name="NationsContainer" type="Node2D" parent="MapContainer"]
+
+[node name="ConflictMarkers" type="Node2D" parent="MapContainer"]
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="TopBar" type="PanelContainer" parent="UI"]
+offset_right = 1920.0
+offset_bottom = 60.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UI/TopBar"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Title" type="Label" parent="UI/TopBar/HBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "GEO-COMMAND"
+
+[node name="Separator" type="VSeparator" parent="UI/TopBar/HBoxContainer"]
+layout_mode = 2
+
+[node name="GameTime" type="Label" parent="UI/TopBar/HBoxContainer"]
+layout_mode = 2
+text = "Game Time: --"
+
+[node name="Separator2" type="VSeparator" parent="UI/TopBar/HBoxContainer"]
+layout_mode = 2
+
+[node name="GlobalStability" type="Label" parent="UI/TopBar/HBoxContainer"]
+layout_mode = 2
+text = "Global Stability: --%"
+
+[node name="Spacer" type="Control" parent="UI/TopBar/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BackButton" type="Button" parent="UI/TopBar/HBoxContainer"]
+layout_mode = 2
+text = "Back to Menu"
+
+[node name="EventFeed" type="PanelContainer" parent="UI"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -350.0
+offset_top = 70.0
+offset_right = -10.0
+offset_bottom = 500.0
+grow_horizontal = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/EventFeed"]
+layout_mode = 2
+
+[node name="EventFeedTitle" type="Label" parent="UI/EventFeed/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "LIVE EVENTS"
+
+[node name="EventList" type="VBoxContainer" parent="UI/EventFeed/VBoxContainer"]
+layout_mode = 2
+
+[node name="NationInfoPanel" type="PanelContainer" parent="UI"]
+visible = false
+offset_left = 10.0
+offset_top = 70.0
+offset_right = 360.0
+offset_bottom = 400.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/NationInfoPanel"]
+layout_mode = 2
+
+[node name="NationName" type="Label" parent="UI/NationInfoPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Nation Name"
+
+[node name="NationGovernment" type="Label" parent="UI/NationInfoPanel/VBoxContainer"]
+layout_mode = 2
+text = "Government: --"
+
+[node name="Separator" type="HSeparator" parent="UI/NationInfoPanel/VBoxContainer"]
+layout_mode = 2
+
+[node name="Stability" type="Label" parent="UI/NationInfoPanel/VBoxContainer"]
+layout_mode = 2
+text = "Stability: --%"
+
+[node name="Economy" type="Label" parent="UI/NationInfoPanel/VBoxContainer"]
+layout_mode = 2
+text = "Economy: --%"
+
+[node name="Population" type="Label" parent="UI/NationInfoPanel/VBoxContainer"]
+layout_mode = 2
+text = "Population: --M"
+
+[node name="Separator2" type="HSeparator" parent="UI/NationInfoPanel/VBoxContainer"]
+layout_mode = 2
+
+[node name="MilitaryTitle" type="Label" parent="UI/NationInfoPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Military Forces"
+
+[node name="MilitaryInfo" type="Label" parent="UI/NationInfoPanel/VBoxContainer"]
+layout_mode = 2
+text = "Infantry: --
+Armor: --
+Air: --"
+
+[node name="Separator3" type="HSeparator" parent="UI/NationInfoPanel/VBoxContainer"]
+layout_mode = 2
+
+[node name="TensionsTitle" type="Label" parent="UI/NationInfoPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Tensions"
+
+[node name="TensionsList" type="VBoxContainer" parent="UI/NationInfoPanel/VBoxContainer"]
+layout_mode = 2
+
+[node name="CloseButton" type="Button" parent="UI/NationInfoPanel/VBoxContainer"]
+layout_mode = 2
+text = "Close"
+
+[node name="ConflictPanel" type="PanelContainer" parent="UI"]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -300.0
+offset_top = -200.0
+offset_right = 300.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/ConflictPanel"]
+layout_mode = 2
+
+[node name="ConflictTitle" type="Label" parent="UI/ConflictPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "ACTIVE CONFLICTS"
+horizontal_alignment = 1
+
+[node name="ConflictList" type="VBoxContainer" parent="UI/ConflictPanel/VBoxContainer"]
+layout_mode = 2
+
+[connection signal="pressed" from="UI/TopBar/HBoxContainer/BackButton" to="." method="_on_back_pressed"]
+[connection signal="pressed" from="UI/NationInfoPanel/VBoxContainer/CloseButton" to="." method="_on_close_nation_info"]
